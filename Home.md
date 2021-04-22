@@ -2,7 +2,7 @@
 ## Documentación De las cartas:
 Las cartas tienen un color, tipo, coste y rareza. Cada carta tiene una versión mejorada o reforjada.
 
-### Color
+### [Color](https://github.com/IES-Rafael-Alberti/oopCards/wiki/Color)
 
 ### Tipo
 
