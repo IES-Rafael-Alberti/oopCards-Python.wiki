@@ -4,7 +4,7 @@ Las cartas tienen un color, tipo, coste y rareza. Cada carta tiene una versión 
 
 ### [Color](https://github.com/IES-Rafael-Alberti/oopCards/wiki/Color)
 
-### Tipo
+### [Tipo](https://github.com/IES-Rafael-Alberti/oopCards/wiki/Tipo)
 
 ### Coste
 
