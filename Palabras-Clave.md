@@ -3,6 +3,6 @@
 
 ### [Buffs](https://github.com/IES-Rafael-Alberti/oopCards/wiki/Buffs)
 
-### Debuffs
+### [Debuffs](https://github.com/IES-Rafael-Alberti/oopCards/wiki/Debuffs)
 
 others:
