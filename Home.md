@@ -13,3 +13,5 @@ Las cartas tienen un color, tipo, coste y rareza. Cada carta tiene una versión 
 ### Palabras Clave
 
 ### Lista cartas
+
+### [Lista Cartas Reforjadas](https://github.com/IES-Rafael-Alberti/oopCards/wiki/Lista-cartas-Reforjadas)
