@@ -12,6 +12,6 @@ Las cartas tienen un color, tipo, coste y rareza. Cada carta tiene una versión 
 
 ### [Palabras Clave](https://github.com/IES-Rafael-Alberti/oopCards/wiki/Palabras-Clave)
 
-### Lista cartas
+### [Lista Cartas](https://github.com/IES-Rafael-Alberti/oopCards/wiki/Lista-Cartas)
 
 ### [Lista Cartas Reforjadas](https://github.com/IES-Rafael-Alberti/oopCards/wiki/Lista-cartas-Reforjadas)
