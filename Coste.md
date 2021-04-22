@@ -1,5 +1,5 @@
 # Cuanto mana gasta usar esa carta. 
-el máximo es 3 y el mínimo es 0.
+El máximo es 3 y el mínimo es 0.
 
 Aunque parezca que siempre se tiene el mismo coste, no es así, ya que otras cartas lo pueden modificar.
 
