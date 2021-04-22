@@ -1,8 +1,8 @@
 # Cuanto cuesta conseguir esa carta
-No puedes llenar tu mazo de ellas, son objetivamente mejores (+1 de mana, 0 de coste)
 
-### Comunes:
 
-### Poco comunes:
+### Comunes: Del montón.
 
-### Raras:
+### Poco comunes: Decentes, si se hacen sinergias.
+
+### Raras: No puedes llenar tu mazo de ellas, son objetivamente mejores (+1 de mana, 0 de coste).
