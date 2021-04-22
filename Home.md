@@ -10,7 +10,7 @@ Las cartas tienen un color, tipo, coste y rareza. Cada carta tiene una versión 
 
 ### [Rareza](https://github.com/IES-Rafael-Alberti/oopCards/wiki/Rareza)
 
-### [Palabras Clave] (https://github.com/IES-Rafael-Alberti/oopCards/wiki/Palabras-Clave)
+### [Palabras Clave](https://github.com/IES-Rafael-Alberti/oopCards/wiki/Palabras-Clave)
 
 ### Lista cartas
 
