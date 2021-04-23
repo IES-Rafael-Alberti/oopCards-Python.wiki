@@ -7,8 +7,8 @@ DAW grupo A del IES Rafael Alberti***
 
 ## **Contenidos**
 
-### [Personajes](Personajes.md)
+### [Personajes](https://github.com/IES-Rafael-Alberti/oopCards/wiki/Personajes)
 
-### [Cartas](Cartas.md)
+### [Cartas](https://github.com/IES-Rafael-Alberti/oopCards/wiki/Cartas)
 
-### [Gameplay](Gameplay.md)
+### [Gameplay](https://github.com/IES-Rafael-Alberti/oopCards/wiki/Gameplay)
