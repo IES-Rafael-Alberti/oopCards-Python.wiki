@@ -1,17 +1,12 @@
-# Prueba de la Wiki: Work in Progress
-## Documentación De las cartas:
-Las cartas tienen un color, tipo, coste y rareza. Cada carta tiene una versión mejorada o reforjada.
+#**Bienvenido a la página principal de CloneSlay `WIP`**
 
-### [Color](https://github.com/IES-Rafael-Alberti/oopCards/wiki/Color)
+---
+>***ClonSlay es un clon del videojuego Slay the Spire (TM).
+Es un proyecto con fines educativos de la asignatura de programación de la clase de 1º 
+DAW grupo A del IES Rafael Alberti***
 
-### [Tipo](https://github.com/IES-Rafael-Alberti/oopCards/wiki/Tipo)
+##**Contenidos**
 
-### [Coste](https://github.com/IES-Rafael-Alberti/oopCards/wiki/Coste)
-
-### [Rareza](https://github.com/IES-Rafael-Alberti/oopCards/wiki/Rareza)
-
-### [Palabras Clave](https://github.com/IES-Rafael-Alberti/oopCards/wiki/Palabras-Clave)
-
-### [Lista Cartas](https://github.com/IES-Rafael-Alberti/oopCards/wiki/Lista-Cartas)
-
-### [Lista Cartas Reforjadas](https://github.com/IES-Rafael-Alberti/oopCards/wiki/Lista-cartas-Reforjadas)
+###[Personajes](Personajes.md)
+###[Cartas](Cartas.md)
+###[Gameplay](Gameplay.md)
